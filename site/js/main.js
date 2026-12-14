@@ -78,6 +78,31 @@
     map.forEach((_, id) => { const s = document.getElementById(id); s && so.observe(s); });
   }
 
+  // Justified text: fall back to left alignment wherever justification would stretch spaces too wide.
+  const MAX_GAP_EM = 0.6;
+  const fitJustify = () => {
+    $$('main p, main address').forEach((el) => {
+      el.classList.remove('no-justify');
+      const cs = getComputedStyle(el);
+      if (cs.textAlign !== 'justify') return;
+      const limit = parseFloat(cs.fontSize) * MAX_GAP_EM;
+      const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      const r = document.createRange();
+      let n;
+      while ((n = tw.nextNode())) {
+        const t = n.textContent;
+        for (let i = t.indexOf(' '); i !== -1; i = t.indexOf(' ', i + 1)) {
+          r.setStart(n, i); r.setEnd(n, i + 1);
+          if (r.getBoundingClientRect().width > limit) { el.classList.add('no-justify'); return; }
+        }
+      }
+    });
+  };
+  let fitTimer;
+  const scheduleFit = () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitJustify, 150); };
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(fitJustify);
+  window.addEventListener('resize', scheduleFit);
+
   const yr = $('#yr');
   if (yr) yr.textContent = new Date().getFullYear();
 

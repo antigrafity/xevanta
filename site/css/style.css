@@ -509,17 +509,11 @@ main:focus{outline:none}
   .hero.has-img .cap-strip{margin-top:36px}
 }
 
-/* ---------- justified descriptions (tablet & desktop), never hyphenated ---------- */
-p,.cat p,.svc p,.why .w p,.ship p,.step p,.value span,.terms p,.notice span,.form-note span,.info address{
-  hyphens:none;-webkit-hyphens:none;-ms-hyphens:none;word-break:normal;overflow-wrap:normal;
-}
+/* ---------- text alignment: never hyphenated; justify only wide paragraphs ---------- */
+p,li,span,address{hyphens:none;-webkit-hyphens:none;-ms-hyphens:none;word-break:normal;overflow-wrap:normal}
+.step p,.sec-head.center p,.cta-box p{text-align:center}
 @media (min-width:768px){
-  p,.cat p,.svc p,.why .w p,.ship p,.step p,.value span,.terms p,.notice span,.form-note span,.info address{text-align:justify;text-justify:inter-word}
-  .sec-head.center p,.step p,.cta-box p{text-align-last:center}
-}
-/* phones: left-aligned to avoid wide word gaps; centered intros stay centered */
-@media (max-width:767px){
-  .sec-head.center p,.step p{text-align:center}
+  .hero .lead,.page-hero p,.lead-lg,.split p.muted,.panel p,.policy p{text-align:justify;text-justify:inter-word}
 }
 /* short single-line UI text stays as is */
 .crumbs,.pill,.brief p,.brief-title,.foot-bottom span,.err,.helper,.drop span,.alert span{text-align:left;text-align-last:auto}
@@ -530,3 +524,9 @@ input,select,textarea{font-size:16px} /* below 16px iOS Safari zooms the page on
 .form-note a{display:inline-block;padding:6px 2px;margin:-6px -2px}
 html,body{max-width:100%}
 img{height:auto}
+
+/* privacy policy */
+.policy{display:grid;gap:18px;margin-top:8px}
+.policy h3{font-size:1.02rem;margin:0 0 4px}
+.policy p{margin:0;color:var(--muted)}
+.no-justify{text-align:left!important}

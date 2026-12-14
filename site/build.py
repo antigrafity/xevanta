@@ -502,7 +502,12 @@ about = head("About | Xevanta Technologies Ltd.",
         <div class="eyebrow">Privacy policy</div>
         <h2>Privacy Policy</h2>
         <p class="muted">Information submitted through the website contact form is used to help Xevanta Technologies Ltd. review and respond to enquiries. The form collects only information reasonably necessary to handle the enquiry, such as your name, company (if applicable), email address, contact number, subject, message, and optional supporting attachments.</p>
-        <div class="notice">{ico("info")}<span><strong>Draft.</strong> The full Privacy Policy, covering what information is collected, how it is used, who may access it, how long it is retained, and how individuals can make privacy-related requests, must be finalised against the company's actual data handling practices and applicable Hong Kong privacy requirements before publication.</span></div>
+        <div class="policy">
+          <div><h3>How we use your information</h3><p>We use the information you submit to review your enquiry, prepare a response or quotation, and communicate with you about your requirement.</p></div>
+          <div><h3>Who may access it</h3><p>Your information is accessed only by Xevanta staff who handle enquiries and, where needed to answer your enquiry, by relevant suppliers or service providers. We do not sell your personal information.</p></div>
+          <div><h3>How long we keep it</h3><p>We keep enquiry information only for as long as it is needed for the purposes above or as required by law.</p></div>
+          <div><h3>Your requests</h3><p>You may ask to access or correct your personal information, or ask a question about this policy, by contacting us through the <a href="contact.html">enquiry form</a>.</p></div>
+        </div>
       </div>
     </div>
   </div>
