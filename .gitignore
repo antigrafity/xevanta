@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Internal source material (not for a public repo)
+*.docx
+WhatsApp Image*.jpeg
+_image-originals/
