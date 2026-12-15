@@ -78,24 +78,38 @@
     map.forEach((_, id) => { const s = document.getElementById(id); s && so.observe(s); });
   }
 
-  // Justified text: fall back to left alignment wherever justification would stretch spaces too wide.
-  const MAX_GAP_EM = 0.6;
-  const fitJustify = () => {
-    $$('main p, main address').forEach((el) => {
-      el.classList.remove('no-justify');
-      const cs = getComputedStyle(el);
-      if (cs.textAlign !== 'justify') return;
-      const limit = parseFloat(cs.fontSize) * MAX_GAP_EM;
-      const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-      const r = document.createRange();
-      let n;
-      while ((n = tw.nextNode())) {
-        const t = n.textContent;
-        for (let i = t.indexOf(' '); i !== -1; i = t.indexOf(' ', i + 1)) {
-          r.setStart(n, i); r.setEnd(n, i + 1);
-          if (r.getBoundingClientRect().width > limit) { el.classList.add('no-justify'); return; }
-        }
+  // Justify every description that runs to 3+ lines; short ones (1-2 lines) keep their normal alignment.
+  // Safety net: if justifying would open up very wide gaps between words, that paragraph is left as is.
+  const MIN_LINES = 3;
+  const MAX_GAP_EM = 1.8;
+  const TARGETS = 'main p, main address, main .value span';
+  const SKIP = '.brief, .crumbs, .pill, .err, .helper, .drop, .alert, .form-note, .err-summary';
+  const maxGap = (el) => {
+    const r = document.createRange();
+    const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    let n, mx = 0;
+    while ((n = tw.nextNode())) {
+      const t = n.textContent;
+      for (let i = t.indexOf(' '); i !== -1; i = t.indexOf(' ', i + 1)) {
+        r.setStart(n, i); r.setEnd(n, i + 1);
+        const rects = r.getClientRects();
+        if (rects.length === 1) mx = Math.max(mx, rects[0].width);
       }
+    }
+    return mx;
+  };
+  const fitJustify = () => {
+    $$(TARGETS).forEach((el) => {
+      if (el.closest(SKIP)) return;
+      el.classList.remove('jfy', 'jfy-c');
+      const cs = getComputedStyle(el);
+      const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.7;
+      const lines = Math.round(el.getBoundingClientRect().height / lh);
+      if (lines < MIN_LINES) return;
+      const centered = cs.textAlign === 'center';
+      el.classList.add('jfy');
+      if (centered) el.classList.add('jfy-c');
+      if (maxGap(el) > parseFloat(cs.fontSize) * MAX_GAP_EM) el.classList.remove('jfy', 'jfy-c');
     });
   };
   let fitTimer;

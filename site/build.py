@@ -130,7 +130,7 @@ FOOT = f'''</main>
   <div class="foot-grid">
     <div class="foot-brand">
       <img src="assets/logo-white.png" alt="Xevanta Technologies Limited" width="320" height="77" loading="lazy">
-      <p>Technology Equipment &amp; Components Supplier, with principal focus on radio communication and camera and optical imaging technology.</p>
+      <p>Technology equipment and components supplier, focused on radio communication equipment, cameras, and optics.</p>
     </div>
     <div><h2 class="foot-h">Company</h2><ul>
       <li><a href="index.html">Home</a></li><li><a href="offerings.html">Offerings</a></li>
@@ -138,7 +138,7 @@ FOOT = f'''</main>
       <li><a href="about.html#privacy">Privacy Policy</a></li></ul></div>
     <div><h2 class="foot-h">Offerings</h2><ul>
       <li><a href="offerings.html#radio">Radio Communication</a></li>
-      <li><a href="offerings.html#imaging">Camera &amp; Optical Imaging</a></li>
+      <li><a href="offerings.html#imaging">Cameras &amp; Optics</a></li>
       <li><a href="offerings.html#general">General Technology</a></li>
       <li><a href="offerings.html#sourcing">Sourcing Support</a></li></ul></div>
     <div><h2 class="foot-h">Office</h2>
@@ -173,8 +173,8 @@ CTA = f'''<section class="cta-band"><div class="wrap">
   <img class="mark" src="assets/mark.png" alt="" aria-hidden="true" width="300" height="233" loading="lazy">
   <div>
     <div class="eyebrow on-dark" style="color:#5cc8ff">Start an enquiry</div>
-    <h2>Have a specific product or component requirement?</h2>
-    <p>Share your specifications, part numbers, quantities, or reference information with us. Our team welcomes your enquiry.</p>
+    <h2>Looking for a specific product or part?</h2>
+    <p>Send us your specifications, part numbers, quantities, or reference photos, and our team will review your enquiry.</p>
   </div>
   <div class="actions"><a class="btn btn-primary" href="contact.html">CONTACT US {ico("arrow")}</a></div>
 </div></div></section>
@@ -225,7 +225,7 @@ home = head("Xevanta Technologies Ltd. | Technology Equipment & Components Suppl
   <div>
     <div class="pill reveal"><b>HK</b> Technology Equipment &amp; Components Supplier</div>
     <h1 class="reveal d1">Connecting Technology.<br><span class="grad-text">Delivering Solutions.</span></h1>
-    <p class="lead reveal d2">Xevanta Technologies Ltd. supports business and industrial procurement requirements through the supply of technology equipment and electronic components, with principal focus on radio communication technology and camera and optical imaging technology.</p>
+    <p class="lead reveal d2">Xevanta Technologies Ltd. supplies technology equipment and electronic components to businesses and industrial buyers. Our main focus is radio communication equipment, cameras, and optics, from complete units to individual parts.</p>
     <div class="actions reveal d3">
       <a class="btn btn-primary" href="offerings.html">EXPLORE OFFERINGS {ico("arrow")}</a>
       <a class="btn btn-glass" href="contact.html">CONTACT US</a>
@@ -235,7 +235,7 @@ home = head("Xevanta Technologies Ltd. | Technology Equipment & Components Suppl
     <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
     <div class="core"><img src="assets/mark.png" alt="" width="300" height="233"></div>
     <div class="chip c1"><span class="ci">{ico("radio")}</span><div>Radio Communication<small>Equipment &amp; components</small></div></div>
-    <div class="chip c2"><span class="ci">{ico("aperture")}</span><div>Optical Imaging<small>Cameras, lenses, modules</small></div></div>
+    <div class="chip c2"><span class="ci">{ico("aperture")}</span><div>Cameras &amp; Optics<small>Cameras, lenses, modules</small></div></div>
     <div class="chip c3"><span class="ci">{ico("chip")}</span><div>Electronic Components<small>Parts &amp; assemblies</small></div></div>
     <div class="chip c4"><span class="ci">{ico("globe")}</span><div>International Enquiries<small>Air &amp; sea freight</small></div></div>
   </div>
@@ -243,8 +243,8 @@ home = head("Xevanta Technologies Ltd. | Technology Equipment & Components Suppl
 <div class="cap-strip"><div class="wrap">
   <div class="cap">{ico("box")}<div><strong>Complete Equipment</strong><span>Full devices and systems</span></div></div>
   <div class="cap">{ico("chip")}<div><strong>Individual Components</strong><span>Parts, modules, accessories</span></div></div>
-  <div class="cap">{ico("search")}<div><strong>Sourcing Coordination</strong><span>Requirement-led review</span></div></div>
-  <div class="cap">{ico("ship")}<div><strong>Air &amp; Sea Freight</strong><span>Coordinated per order</span></div></div>
+  <div class="cap">{ico("search")}<div><strong>Sourcing Coordination</strong><span>Based on your specifications</span></div></div>
+  <div class="cap">{ico("ship")}<div><strong>Air &amp; Sea Freight</strong><span>Arranged for each order</span></div></div>
 </div></div>
 </section>
 
@@ -263,9 +263,9 @@ home = head("Xevanta Technologies Ltd. | Technology Equipment & Components Suppl
   </div>
   <div class="reveal d1">
     <div class="eyebrow">Who we are</div>
-    <h2>Finding the right equipment and components, made straightforward.</h2>
-    <p class="lead-lg">Finding the right equipment and components is an important part of maintaining reliable operations. Xevanta Technologies works with customer requirements to identify relevant products and coordinate sourcing and supply options.</p>
-    {checks(["From complete equipment to individual parts", "Careful review of every requirement", "Clear communication and practical supply coordination"])}
+    <h2>Finding the right equipment and components, made simple.</h2>
+    <p class="lead-lg">The right equipment and parts keep your business running smoothly. Tell us what you need, and we will look for suitable products and work out sourcing and supply options with you.</p>
+    {checks(["From complete equipment to individual parts", "A careful look at every request", "Clear communication from enquiry to delivery"])}
     <a class="btn btn-dark" href="about.html">ABOUT XEVANTA {ico("arrow")}</a>
   </div>
 </div></section>
@@ -274,20 +274,20 @@ home = head("Xevanta Technologies Ltd. | Technology Equipment & Components Suppl
   <div class="sec-head center reveal">
     <div class="eyebrow">Featured supply categories</div>
     <h2>Technology we supply</h2>
-    <p>Complete equipment and individual parts across our principal technology categories.</p>
+    <p>Complete equipment and individual parts across our main product areas.</p>
   </div>
   <div class="cards c3">
     <article class="cat reveal{" has-media" if img("product-radio") else ""}">{media("product-radio")}<span class="num">01</span>{icon_box("radio","radio","")}
       <h3>Radio Communication Equipment &amp; Components</h3>
-      <p>Radio communication devices, transceivers, modules, radio frequency components, accessories, and supporting hardware.</p>
+      <p>Two-way radios, radio modules, radio parts, accessories, and related hardware.</p>
       <a class="link-arrow" href="offerings.html#radio">Explore category {ico("arrow")}</a></article>
     <article class="cat reveal d1{" has-media" if img("product-imaging") else ""}">{media("product-imaging")}<span class="num">02</span>{icon_box("imaging","aperture","")}
-      <h3>Camera &amp; Optical Imaging Equipment and Components</h3>
-      <p>Camera equipment, optical lenses, camera modules, imaging components, and related hardware.</p>
+      <h3>Camera &amp; Optical Equipment and Components</h3>
+      <p>Cameras, lenses, camera modules, sensors, and related hardware.</p>
       <a class="link-arrow" href="offerings.html#imaging">Explore category {ico("arrow")}</a></article>
     <article class="cat reveal d2{" has-media" if img("product-general") else ""}">{media("product-general")}<span class="num">03</span>{icon_box("general","chip"," navy")}
       <h3>General Technology Supplies</h3>
-      <p>Selected electronic components, industrial technology equipment, technical hardware, and other specialized supply items.</p>
+      <p>Electronic components, industrial equipment, technical hardware, and hard-to-find parts.</p>
       <a class="link-arrow" href="offerings.html#general">Explore category {ico("arrow")}</a></article>
   </div>
 </div></section>
@@ -295,22 +295,22 @@ home = head("Xevanta Technologies Ltd. | Technology Equipment & Components Suppl
 <section class="dark on-dark"><div class="grid-bg"></div><div class="wrap">
   <div class="sec-head center reveal">
     <div class="eyebrow">How we work</div>
-    <h2>From requirement to supply</h2>
-    <p>Our supply support begins with understanding the requested product, its technical requirements, quantity, and delivery expectations.</p>
+    <h2>From Enquiry to Delivery</h2>
+    <p>Every order starts with understanding what you need: the product, its specifications, the quantity, and when and where it should arrive.</p>
   </div>
   <div class="process">
-    <div class="step reveal"><div class="sn">{ico("chat")}</div><h3>Share Your Requirement</h3><p>Send product descriptions, part numbers, specifications, and quantities.</p></div>
-    <div class="step reveal d1"><div class="sn">{ico("search")}</div><h3>Requirement Review</h3><p>We review technical details and delivery expectations.</p></div>
-    <div class="step reveal d2"><div class="sn">{ico("quote")}</div><h3>Sourcing &amp; Quotation</h3><p>We review sourcing options and coordinate quotation details.</p></div>
-    <div class="step reveal d3"><div class="sn">{ico("truck")}</div><h3>Order &amp; Delivery</h3><p>Order and delivery coordination, as agreed for each transaction.</p></div>
+    <div class="step reveal"><div class="sn">{ico("chat")}</div><h3>Tell Us What You Need</h3><p>Send us product details, part numbers, specifications, and quantities.</p></div>
+    <div class="step reveal d1"><div class="sn">{ico("search")}</div><h3>Technical Review</h3><p>We check the technical details and your delivery timeline.</p></div>
+    <div class="step reveal d2"><div class="sn">{ico("quote")}</div><h3>Sourcing &amp; Quotation</h3><p>We look at sourcing options and prepare a quotation.</p></div>
+    <div class="step reveal d3"><div class="sn">{ico("truck")}</div><h3>Order &amp; Delivery</h3><p>We arrange the order and delivery on the terms agreed with you.</p></div>
   </div>
 </div></section>
 
 <section><div class="wrap split">
   <div class="reveal">
     <div class="eyebrow">International enquiries</div>
-    <h2>Based in Hong Kong. Welcoming enquiries across international markets.</h2>
-    <p class="lead-lg">Enquiries from other regions may also be considered, subject to product availability, shipping feasibility, and applicable requirements.</p>
+    <h2>Based in Hong Kong, open to international enquiries.</h2>
+    <p class="lead-lg">We also consider enquiries from other regions, depending on product availability, shipping options, and local requirements.</p>
     <div class="mtags">
       <span>{ico("globe")}Europe</span><span>{ico("globe")}Middle East &amp; UAE</span><span>{ico("globe")}Asia</span>
       <span>{ico("globe")}ASEAN</span><span>{ico("globe")}North America &amp; US</span>
@@ -347,39 +347,39 @@ def offer(id_, rev, icon, eyebrow, title, text, items, tags, num, key=None):
 offerings = head("Offerings | Xevanta Technologies Ltd.",
                  "Radio communication, camera and optical imaging, and general technology equipment and components.",
                  "offerings") + page_hero("Offerings", "Products &amp; Components", key="offerings", text=
-                 "Xevanta supplies both complete equipment and individual parts and components. Product availability, specifications, and sourcing arrangements are reviewed according to each enquiry.") + f'''
+                 "We supply complete equipment as well as individual parts and components. Availability, specifications, and sourcing are checked for each enquiry.") + f'''
 <section style="padding-top:20px;padding-bottom:20px"><div class="wrap">
-{offer("radio", False, "radio", "Principal focus", "Radio Communication Equipment &amp; Components",
-  "We support procurement requirements for radio communication equipment and related components. Depending on the requirement, supply enquiries may cover complete devices as well as the parts and accessories used with communication equipment.",
-  [("radio","Radio communication equipment and transceivers"),("module","Radio modules and electronic assemblies"),
-   ("chip","Radio frequency components and related parts"),("antenna","Antennas, connectors, cables, and accessories"),
+{offer("radio", False, "radio", "Main focus", "Radio Communication Equipment &amp; Components",
+  "We supply radio communication equipment and the parts that go with it. Depending on what you need, we can source complete devices or the individual parts and accessories used with them.",
+  [("radio","Two-way radios and radio communication equipment"),("module","Radio modules and electronic assemblies"),
+   ("chip","Radio components and related parts"),("antenna","Antennas, connectors, cables, and accessories"),
    ("power","Power, interface, and supporting electronic components")],
-  ["Transceivers","RF Components","Antennas","Connectors &amp; Cables"], "01", "radio")}
-{offer("imaging", True, "aperture", "Principal focus", "Camera &amp; Optical Imaging Equipment and Components",
-  "We support enquiries for camera equipment and related optical and electronic components, including complete equipment and selected replacement or integration parts.",
-  [("camera","Camera equipment and related components"),("lens","Optical lenses and lens assemblies"),
-   ("sensor","Camera modules and imaging sensors"),("chip","Imaging-related electronic components"),
-   ("mount","Mounting accessories and supporting hardware")],
-  ["Optical Lenses","Camera Modules","Imaging Sensors","Mounting Hardware"], "02", "imaging")}
-{offer("general", False, "chip", "Broader scope", "General Technology Supplies",
-  "In addition to our principal focus areas, Xevanta can review enquiries for a broader range of technology and industrial supply items, subject to product scope and sourcing feasibility.",
-  [("chip","Electronic components and accessories"),("factory","Industrial technology equipment"),
-   ("server","Technical and system hardware"),("puzzle","Specialized equipment and related parts"),
-   ("search","General procurement and sourcing requirements")],
-  ["Electronic Parts","Industrial Equipment","System Hardware","Specialized Items"], "03", "general")}
+  ["Two-Way Radios","Radio Parts","Antennas","Connectors &amp; Cables"], "01", "radio")}
+{offer("imaging", True, "aperture", "Main focus", "Camera &amp; Optical Equipment and Components",
+  "We supply cameras and the optical and electronic parts used with them, from complete units to replacement parts and parts for building into your own products.",
+  [("camera","Cameras and camera components"),("lens","Optical lenses and lens assemblies"),
+   ("sensor","Camera modules and sensors"),("chip","Electronic parts for cameras"),
+   ("mount","Mounts, brackets, and other accessories")],
+  ["Optical Lenses","Camera Modules","Camera Sensors","Mounting Hardware"], "02", "imaging")}
+{offer("general", False, "chip", "Wider range", "General Technology Supplies",
+  "Beyond our main product areas, we can also look into a wider range of technology and industrial items, as long as they fit our scope and can be sourced.",
+  [("chip","Electronic components and accessories"),("factory","Industrial equipment"),
+   ("server","Technical hardware"),("puzzle","Hard-to-find equipment and parts"),
+   ("search","Other sourcing requests")],
+  ["Electronic Parts","Industrial Equipment","System Hardware","Hard-to-Find Parts"], "03", "general")}
 </div></section>
 
 <section id="sourcing" class="soft anchor"><div class="wrap">
   <div class="sec-head center reveal">
     <div class="eyebrow">Supply &amp; sourcing support</div>
     <h2>Services that support your procurement</h2>
-    <p>Beyond supplying equipment and components, we help customers move from an initial requirement to a suitable product and supply arrangement.</p>
+    <p>Besides supplying equipment and parts, we help you go from a first idea of what you need to the right product and a clear supply arrangement.</p>
   </div>
   <div class="cards c2">
-    <div class="svc reveal"><div class="icon-box">{ico("box")}</div><div><h3>Equipment &amp; Component Supply</h3><p>Supply of complete equipment and individual parts and components across our principal technology categories and selected general technology supply requirements.</p></div></div>
-    <div class="svc reveal d1"><div class="icon-box">{ico("link")}</div><div><h3>Procurement &amp; Sourcing Solutions</h3><p>Reviewing part numbers and specifications, identifying potential supply options, coordinating supplier and product information, and supporting quotation and order arrangements.</p></div></div>
-    <div class="svc reveal"><div class="icon-box navy">{ico("bulb")}</div><div><h3>Product &amp; Technical Advisory</h3><p>Product selection guidance, review of customer-provided specifications, component compatibility considerations, configuration options, and alternative product recommendations.</p></div></div>
-    <div class="svc reveal d1"><div class="icon-box navy">{ico("sliders")}</div><div><h3>Customization &amp; Configuration Coordination</h3><p>Where appropriate, we coordinate configuration changes or product adaptations with relevant manufacturers or qualified technical partners, such as component selection, connector and cable configuration, mounting arrangements, and housing requirements. Feasibility and responsibility are assessed and agreed individually.</p></div></div>
+    <div class="svc reveal"><div class="icon-box">{ico("box")}</div><div><h3>Equipment &amp; Component Supply</h3><p>Complete equipment and individual parts across our main product areas, plus selected general technology items.</p></div></div>
+    <div class="svc reveal d1"><div class="icon-box">{ico("link")}</div><div><h3>Procurement &amp; Sourcing Solutions</h3><p>We check part numbers and specifications, look for supply options, gather supplier and product information, and help with quotations and orders.</p></div></div>
+    <div class="svc reveal"><div class="icon-box navy">{ico("bulb")}</div><div><h3>Product &amp; Technical Advisory</h3><p>Help with choosing products, checking your specifications, looking at whether parts work together, comparing configuration options, and suggesting alternatives.</p></div></div>
+    <div class="svc reveal d1"><div class="icon-box navy">{ico("sliders")}</div><div><h3>Customization &amp; Configuration Coordination</h3><p>When needed, we work with manufacturers or qualified technical partners on changes to a product, such as choosing components, setting up connectors and cables, mounting, or housings. What is possible, and who is responsible for what, is agreed for each project.</p></div></div>
   </div>
 </div></section>
 
@@ -389,10 +389,10 @@ offerings = head("Offerings | Xevanta Technologies Ltd.",
     <h2>How an enquiry moves forward</h2>
   </div>
   <div class="process light">
-    <div class="step reveal"><div class="sn">{ico("spec")}</div><h3>Specification Review</h3><p>Review of product descriptions, part numbers, and technical specifications.</p></div>
-    <div class="step reveal d1"><div class="sn">{ico("search")}</div><h3>Sourcing Enquiries</h3><p>Sourcing enquiries for equipment and components, with product and supplier information coordinated.</p></div>
-    <div class="step reveal d2"><div class="sn">{ico("quote")}</div><h3>Quotation</h3><p>Quotation and supply-detail coordination.</p></div>
-    <div class="step reveal d3"><div class="sn">{ico("truck")}</div><h3>Order &amp; Delivery</h3><p>Order and delivery coordination, as agreed for each transaction.</p></div>
+    <div class="step reveal"><div class="sn">{ico("spec")}</div><h3>Specification Review</h3><p>We review product descriptions, part numbers, and technical specifications.</p></div>
+    <div class="step reveal d1"><div class="sn">{ico("search")}</div><h3>Sourcing Enquiries</h3><p>We contact suppliers and gather product information.</p></div>
+    <div class="step reveal d2"><div class="sn">{ico("quote")}</div><h3>Quotation</h3><p>We prepare a quotation and confirm supply details.</p></div>
+    <div class="step reveal d3"><div class="sn">{ico("truck")}</div><h3>Order &amp; Delivery</h3><p>We arrange the order and delivery on the terms agreed with you.</p></div>
   </div>
 </div></section>
 {CTA}''' + FOOT
@@ -409,32 +409,32 @@ about = head("About | Xevanta Technologies Ltd.",
 <section id="company" class="anchor"><div class="wrap split" style="align-items:start">
   <div class="reveal">
     <div class="eyebrow">Company introduction</div>
-    <h2>Supporting procurement across selected technology categories.</h2>
+    <h2>Helping businesses source the right technology.</h2>
   </div>
   <div class="reveal d1">
-    <p class="lead-lg">Xevanta Technologies Ltd. is a Hong Kong-based general supplier of technology equipment and electronic components. The company supports procurement requirements across selected technology and industrial categories, with particular focus on radio communication technology and camera and optical imaging technology.</p>
-    <p class="muted">Our supply scope includes complete equipment as well as individual parts and components. By reviewing customer requirements and coordinating sourcing options, we aim to help customers identify suitable products for their business, technical, and operational needs.</p>
-    <p class="muted">Every enquiry is considered with attention to the product details and requirements provided.</p>
+    <p class="lead-lg">Xevanta Technologies Ltd. is a Hong Kong-based supplier of technology equipment and electronic components. We work across selected technology and industrial categories, with a particular focus on radio communication equipment, cameras, and optics.</p>
+    <p class="muted">We supply complete equipment as well as individual parts and components. By looking closely at each request and comparing sourcing options, we help customers find products that suit their business and technical needs.</p>
+    <p class="muted">Every enquiry gets careful attention to the details you share with us.</p>
   </div>
 </div>
 <div class="wrap"><div class="values">
-  <div class="value reveal">{ico("chat")}<strong>Professional Communication</strong><span>Clear, consistent discussions throughout every enquiry.</span></div>
+  <div class="value reveal">{ico("chat")}<strong>Professional Communication</strong><span>Clear and consistent updates throughout every enquiry.</span></div>
   <div class="value reveal d1">{ico("shield")}<strong>Responsible Business Practices</strong><span>Accurate, transparent handling of supply details.</span></div>
-  <div class="value reveal d2">{ico("target")}<strong>Practical Approach to Supply</strong><span>Focused on what each requirement actually needs.</span></div>
+  <div class="value reveal d2">{ico("target")}<strong>Practical Approach to Supply</strong><span>Focused on what each order really needs.</span></div>
 </div></div></section>
 
 <section id="markets" class="soft anchor"><div class="wrap split" style="align-items:start">
   <div class="reveal">
     <div class="eyebrow">Our markets</div>
     <h2>Commercial and industrial applications</h2>
-    <p class="lead-lg">Xevanta welcomes enquiries from businesses and organizations with equipment and component requirements across relevant commercial and industrial applications.</p>
+    <p class="lead-lg">We welcome enquiries from businesses and organizations that need equipment or components for commercial and industrial use.</p>
   </div>
   <div class="reveal d1"><div class="mtags" style="margin-top:0">
-    <span>{ico("factory")}Industrial and commercial operations</span>
-    <span>{ico("radio")}Radio communication and connectivity applications</span>
-    <span>{ico("aperture")}Imaging and optical equipment applications</span>
-    <span>{ico("layers")}Technology procurement and distribution</span>
-    <span>{ico("search")}Specialized equipment sourcing</span>
+    <span>{ico("factory")}Industrial and commercial businesses</span>
+    <span>{ico("radio")}Radio communication and connectivity</span>
+    <span>{ico("aperture")}Camera and optical equipment</span>
+    <span>{ico("layers")}Technology purchasing and distribution</span>
+    <span>{ico("search")}Sourcing hard-to-find equipment</span>
   </div></div>
 </div></section>
 
@@ -443,7 +443,7 @@ about = head("About | Xevanta Technologies Ltd.",
     <div class="reveal">
       <div class="eyebrow">International market reach</div>
       <h2>Enquiries welcome from international markets</h2>
-      <p>Enquiries from other regions may also be considered, subject to product availability, shipping feasibility, and applicable requirements.</p>
+      <p>We also consider enquiries from other regions, depending on product availability, shipping options, and local requirements.</p>
     </div>
     <div class="regions reveal d1" style="margin-top:0">
       <div class="region">{ico("globe")}<div><strong>Europe</strong></div></div>
@@ -456,13 +456,13 @@ about = head("About | Xevanta Technologies Ltd.",
   <div class="sec-head reveal" style="margin:90px 0 34px">
     <div class="eyebrow">International shipping &amp; logistics</div>
     <h2>Air freight or sea freight</h2>
-    <p>Xevanta can coordinate international shipping arrangements, subject to the nature of the goods, shipment size and weight, destination, delivery schedule, carrier availability, and applicable import, export, and transit requirements.</p>
+    <p>We can arrange international shipping. The best option depends on the type of goods, shipment size and weight, destination, delivery timeline, carrier availability, and import, export, and transit rules.</p>
   </div>
   <div class="cards c2">
-    <div class="ship reveal{bg_cls("ship-air")}"{bg_style("ship-air")}>{ico("plane","ico bigico")}<div class="icon-box">{ico("plane")}</div><h3>Air Freight</h3><p>May be considered for time-sensitive shipments, smaller consignments, and selected equipment or components where air transport is suitable.</p></div>
-    <div class="ship reveal d1{bg_cls("ship-sea")}"{bg_style("ship-sea")}>{ico("ship","ico bigico")}<div class="icon-box">{ico("ship")}</div><h3>Sea Freight</h3><p>May be considered for larger consignments, consolidated cargo, and shipments where ocean transport is an appropriate option.</p></div>
+    <div class="ship reveal{bg_cls("ship-air")}"{bg_style("ship-air")}>{ico("plane","ico bigico")}<div class="icon-box">{ico("plane")}</div><h3>Air Freight</h3><p>A good fit for urgent shipments, smaller consignments, and items that are suitable for air transport.</p></div>
+    <div class="ship reveal d1{bg_cls("ship-sea")}"{bg_style("ship-sea")}>{ico("ship","ico bigico")}<div class="icon-box">{ico("ship")}</div><h3>Sea Freight</h3><p>A good fit for larger consignments, consolidated cargo, and shipments that can travel by sea.</p></div>
   </div>
-  <div class="terms reveal">{ico("doc")}<div><strong>Shipping Terms</strong><p>Shipping arrangements, freight charges, insurance responsibilities, customs formalities, and delivery terms are agreed for each order. Where applicable, the relevant Incoterms&reg; rule and named place will be stated in the quotation or sales contract.</p></div></div>
+  <div class="terms reveal">{ico("doc")}<div><strong>Shipping Terms</strong><p>Shipping arrangements, freight charges, insurance responsibilities, customs formalities, and delivery terms are agreed for each order. Where relevant, the Incoterms&reg; rule and named place are stated in the quotation or sales contract.</p></div></div>
 </div></section>
 
 <section id="warranty" class="anchor"><div class="wrap">
@@ -472,8 +472,8 @@ about = head("About | Xevanta Technologies Ltd.",
       <div>
         <div class="eyebrow">Warranty policy</div>
         <h2>Warranty</h2>
-        <p class="lead-lg">Warranty coverage, where applicable, is subject to the product, manufacturer terms, supplier conditions, and the agreed terms of each transaction. Customers should review the warranty information provided with the quotation or order confirmation.</p>
-        <p class="muted">For warranty-related questions, contact Xevanta through the website enquiry form and include the product description, order reference (if available), and a summary of the issue.</p>
+        <p class="lead-lg">Warranty coverage, where it applies, depends on the product, the manufacturer's terms, the supplier's conditions, and the terms agreed for each order. Please check the warranty information included with your quotation or order confirmation.</p>
+        <p class="muted">For warranty questions, contact us through the enquiry form and include the product description, your order reference (if you have one), and a short description of the issue.</p>
         <a class="btn btn-dark" href="contact.html">WARRANTY ENQUIRY {ico("arrow")}</a>
       </div>
     </div>
@@ -486,11 +486,11 @@ about = head("About | Xevanta Technologies Ltd.",
     <h2>Why work with Xevanta</h2>
   </div>
   <div class="why">
-    <div class="w reveal"><div class="n">01</div>{ico("box")}<h3>Equipment and Component Supply</h3><p>We consider requirements for both complete equipment and individual parts and components.</p></div>
-    <div class="w reveal d1"><div class="n">02</div>{ico("target")}<h3>Focused Technology Categories</h3><p>Our principal areas of focus are radio communication and camera and optical imaging technologies.</p></div>
-    <div class="w reveal d2"><div class="n">03</div>{ico("expand")}<h3>Broader Sourcing Scope</h3><p>Our general supply approach allows us to review additional technology and industrial procurement enquiries.</p></div>
-    <div class="w reveal"><div class="n">04</div>{ico("spec")}<h3>Requirement-Led Approach</h3><p>We pay attention to product descriptions, specifications, quantities, and delivery requirements.</p></div>
-    <div class="w reveal d1"><div class="n">05</div>{ico("chat")}<h3>Clear Business Communication</h3><p>We aim to keep sourcing discussions and supply details clear throughout the enquiry process.</p></div>
+    <div class="w reveal"><div class="n">01</div>{ico("box")}<h3>Equipment and Component Supply</h3><p>We handle requests for complete equipment as well as individual parts.</p></div>
+    <div class="w reveal d1"><div class="n">02</div>{ico("target")}<h3>Focused Product Areas</h3><p>We focus on radio communication equipment, cameras, and optics.</p></div>
+    <div class="w reveal d2"><div class="n">03</div>{ico("expand")}<h3>Wider Sourcing Range</h3><p>We can also look into other technology and industrial items you need.</p></div>
+    <div class="w reveal"><div class="n">04</div>{ico("spec")}<h3>Built Around Your Needs</h3><p>We work from your product details, specifications, quantities, and delivery needs.</p></div>
+    <div class="w reveal d1"><div class="n">05</div>{ico("chat")}<h3>Clear Business Communication</h3><p>We keep you informed and keep supply details clear from first enquiry to delivery.</p></div>
   </div>
 </div></section>
 
@@ -501,9 +501,9 @@ about = head("About | Xevanta Technologies Ltd.",
       <div>
         <div class="eyebrow">Privacy policy</div>
         <h2>Privacy Policy</h2>
-        <p class="muted">Information submitted through the website contact form is used to help Xevanta Technologies Ltd. review and respond to enquiries. The form collects only information reasonably necessary to handle the enquiry, such as your name, company (if applicable), email address, contact number, subject, message, and optional supporting attachments.</p>
+        <p class="muted">When you send an enquiry through our website, we use the information to review and respond to it. We only ask for what we need to handle your enquiry: your name, company (if any), email address, contact number, subject, message, and any files you choose to attach.</p>
         <div class="policy">
-          <div><h3>How we use your information</h3><p>We use the information you submit to review your enquiry, prepare a response or quotation, and communicate with you about your requirement.</p></div>
+          <div><h3>How we use your information</h3><p>We use the information you submit to review your enquiry, prepare a response or quotation, and communicate with you about your enquiry.</p></div>
           <div><h3>Who may access it</h3><p>Your information is accessed only by Xevanta staff who handle enquiries and, where needed to answer your enquiry, by relevant suppliers or service providers. We do not sell your personal information.</p></div>
           <div><h3>How long we keep it</h3><p>We keep enquiry information only for as long as it is needed for the purposes above or as required by law.</p></div>
           <div><h3>Your requests</h3><p>You may ask to access or correct your personal information, or ask a question about this policy, by contacting us through the <a href="contact.html">enquiry form</a>.</p></div>
@@ -528,13 +528,13 @@ def field(name, label, icon, kind="input", required=False, extra="", full=False)
     return f'''<div class="field"><label for="{name}">{label} {req}</label><div class="{cls}">{ico(icon)}{ctl}</div><div class="err" id="{name}-err" data-err="{name}"></div></div>'''
 
 OPTS = "".join(f"<option>{o}</option>" for o in [
-    "Radio communication equipment / components", "Camera &amp; optical imaging equipment / components",
+    "Radio communication equipment / components", "Camera &amp; optical equipment / components",
     "General technology supplies", "Quotation request", "Warranty question", "Other"])
 
 contact = head("Contact | Xevanta Technologies Ltd.",
                "Send a product enquiry or sourcing request to Xevanta Technologies Ltd., Mong Kok, Hong Kong.",
-               "contact") + page_hero("Contact", "Let’s talk about your requirement", key="contact", text=
-               "For product enquiries, component requirements, or sourcing requests, send us a message using the online enquiry form. Include as much relevant product information as possible.") + f'''
+               "contact") + page_hero("Contact", "Let’s talk about what you need", key="contact", text=
+               "Send us your product enquiry, part request, or sourcing question using the form below. The more product details you include, the better we can understand what you need.") + f'''
 <section style="padding-top:0"><div class="wrap contact-wrap">
   <div class="form-card reveal">
     <div class="eyebrow">Online enquiry</div>
@@ -581,7 +581,7 @@ contact = head("Contact | Xevanta Technologies Ltd.",
         <li>{ico("check")}Product description or reference</li>
         <li>{ico("check")}Part numbers and technical specifications</li>
         <li>{ico("check")}Required quantities</li>
-        <li>{ico("check")}Delivery destination and expectations</li>
+        <li>{ico("check")}Delivery destination and timeline</li>
         <li>{ico("check")}Product pictures or technical documents</li>
       </ul>
     </div>

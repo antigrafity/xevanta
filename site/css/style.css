@@ -509,12 +509,9 @@ main:focus{outline:none}
   .hero.has-img .cap-strip{margin-top:36px}
 }
 
-/* ---------- text alignment: never hyphenated; justify only wide paragraphs ---------- */
+/* ---------- text alignment: never hyphenated; long descriptions justified by js/main.js ---------- */
 p,li,span,address{hyphens:none;-webkit-hyphens:none;-ms-hyphens:none;word-break:normal;overflow-wrap:normal}
 .step p,.sec-head.center p,.cta-box p{text-align:center}
-@media (min-width:768px){
-  .hero .lead,.page-hero p,.lead-lg,.split p.muted,.panel p,.policy p{text-align:justify;text-justify:inter-word}
-}
 /* short single-line UI text stays as is */
 .crumbs,.pill,.brief p,.brief-title,.foot-bottom span,.err,.helper,.drop span,.alert span{text-align:left;text-align-last:auto}
 .nw{white-space:nowrap}
@@ -529,4 +526,8 @@ img{height:auto}
 .policy{display:grid;gap:18px;margin-top:8px}
 .policy h3{font-size:1.02rem;margin:0 0 4px}
 .policy p{margin:0;color:var(--muted)}
-.no-justify{text-align:left!important}
+.jfy{text-align:justify!important;text-justify:inter-word}
+.jfy-c{text-align-last:center}
+/* let grid/flex children shrink so long labels wrap instead of widening the page */
+.split>*,.hero-grid>*,.offer>*,.panel-grid>*{min-width:0}
+.mtags span{max-width:100%}
